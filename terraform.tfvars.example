@@ -1,0 +1,18 @@
+region = "eu-west-2"
+
+st_vpc_id = "vpc-st123456"
+ot_vpc_id = "vpc-ot123456"
+
+st_tgw_id = "tgw-st123456"
+ot_tgw_id = "tgw-ot123456"
+
+st_firewall_name = "st-network-firewall"
+ot_firewall_name = "ot-network-firewall"
+
+st_flow_log_group_name = "/aws/vpc/st/flowlogs"
+ot_flow_log_group_name = "/aws/vpc/ot/flowlogs"
+
+zscaler_st_instances = ["i-0stzscaler1"]
+zscaler_ot_instances = ["i-0otzscaler1"]
+
+alarm_email = "network-alerts@example.com"
